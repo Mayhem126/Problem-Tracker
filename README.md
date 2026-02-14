@@ -1,41 +1,27 @@
-# Chrome-Extension-Base-Template
-This is a basic Chrome Extension base template for starting new projects off of initialized with a MIT license.
+# AZ Problem Tracker
+
+A Chrome Extension that allows users to bookmark and manage coding problems from **maang.in** for later practice.
 
 ## Features
-- ..
-- ..
-- ..
-
-## Author
-First Last
-- [Author Website]()
-- [Author Github]()
-- [Project Repository]()
-
-## Requirements
-### Knowledge
-- HTML
-- CSS
-- Javascript
-- Chrome API
-### Tools
-- Google Chrome Browser
-- IDE or Text Editor of Your Choice
+- Bookmark problems directly from the problem page
+- View bookmarked problems in extension popup
+- Open problems in a new tab
+- Delete bookmarks easily
+- Sync bookmarks using Chrome Storage
 
 ## Setup Instructions
+
 ### For Developers
-1. Make a clone of this project, unzipped.
-2. Open Chrome Browser
-3. In a new or blank tab, type in "chrome://extensions/" (without the quotes of course) and click [Enter].
-4. At the top right corner of the page, **enable** "Developer Mode"
-5. Click the button on the page that says "Load Unpacked"
-6. Navigate to your unzipped project folder and select that and hit OK.
-7. You are now ready to start working on the extension! Just make sure you reload after each change you make to see the changes take place.
+1. Clone this repository.
+2. Open Chrome Browser.
+3. Go to `chrome://extensions/`.
+4. Enable **Developer Mode**.
+5. Click **Load Unpacked**.
+6. Select the project folder.
+7. Reload the extension after making changes.
 
 ### For End Users
-1. ...
-2. ...
-3. ...
-
-## License
-Please refer to LICENSE file.
+1. Install the extension (developer mode or packaged build).
+2. Open a problem on `maang.in`.
+3. Click the bookmark icon to save the problem.
+4. Open the extension popup to view or manage bookmarks.
