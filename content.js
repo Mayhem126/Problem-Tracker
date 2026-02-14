@@ -1,9 +1,22 @@
 const imgURL = chrome.runtime.getURL("assets/bookmark.png")
 const AZ_PROBLEM_KEY = "AZ_PROBLEM_KEY"
 
-window.addEventListener("load", addBookmarkButton)
+const observer = new MutationObserver(() => {
+  addBookmarkButton()
+})
+
+observer.observe(document.body, { childList: true, subtree: true })
+
+addBookmarkButton()
+
+function onProblemsPage() {
+  return window.location.pathname.startsWith("/problems/")
+}
 
 function addBookmarkButton() {
+  if (!onProblemsPage() || document.getElementById("add-bookmark-button"))
+    return
+
   const parent = document.getElementsByClassName(
     "coding_problem_info_heading__G9ueL"
   )[0].parentNode
